@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-**MystiMedicare **is a comprehensive healthcare management system designed for clinic operations. The system facilitates the management of personal and medical information for patients, as well as the daily operations performed by nurses and administrators.
+**MystiMedicare** is a comprehensive healthcare management system designed for clinic operations. The system facilitates the management of personal and medical information for patients, as well as the daily operations performed by nurses and administrators.
 
 ## Key Features:
 
