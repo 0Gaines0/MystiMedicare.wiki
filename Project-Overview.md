@@ -14,7 +14,7 @@
 
 ## Contributors
 
-* **Daniel Rivera**\ Email: drivera3@my.westga.edu
+* **Daniel Rivera**\Email: drivera3@my.westga.edu
 
-* **Jeffrey Gaines**\ Email: jg00242@my.westga.edu
+* **Jeffrey Gaines**\Email: jg00242@my.westga.edu
 
