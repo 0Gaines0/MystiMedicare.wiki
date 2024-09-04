@@ -12,7 +12,7 @@
 * **Lab Tests**: Order and record laboratory tests efficiently.
 * **Administrative Reports**: Generate comprehensive reports for administrative use.
 
-## Product Backlog
+## Product Backlog / User Stories
 
 [ProductBacklog.pdf](https://github.com/user-attachments/files/16870770/ProductBacklog.pdf)
 
