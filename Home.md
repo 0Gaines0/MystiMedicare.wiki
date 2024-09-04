@@ -12,6 +12,10 @@
 * **Lab Tests**: Order and record laboratory tests efficiently.
 * **Administrative Reports**: Generate comprehensive reports for administrative use.
 
+## Product Backlog
+
+[Product Backlog.pdf](https://github.com/user-attachments/files/16870700/Product.Backlog.pdf)
+
 ## Contributors
 
 * **Daniel Rivera**<br />Email: drivera3@my.westga.edu
