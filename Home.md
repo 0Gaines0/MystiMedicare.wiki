@@ -18,6 +18,10 @@
 
 [UserStories](https://drive.google.com/file/d/1C37uJgeLx78I-3O81adCuMBceWetPhsl/view?usp=sharing)
 
+## DataBase Design
+
+[iteration1DB-jeffery-daniel.pdf](https://github.com/user-attachments/files/17234309/iteration1DB-jeffery-daniel.pdf)
+
 ## Contributors
 
 * **Daniel Rivera**<br />Email: drivera3@my.westga.edu
