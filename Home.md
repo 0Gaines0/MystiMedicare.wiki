@@ -24,7 +24,7 @@
 
 ## Iteration 2
 
-* Login/Logout
+* Login/Logout - estimated time-6 hours | actual time-5
 
 
 ## Contributors
