@@ -24,7 +24,7 @@
 
 ## Iteration 2
 
-Login/Logout
+* Login/Logout
 
 
 ## Contributors
