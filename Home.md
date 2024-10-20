@@ -24,9 +24,9 @@
 
 ## Iteration 2
 
-* Login/Logout - estimated_time-6 hours | actual_time-5
+* Login/Logout -     estimated_time-6 hours | actual_time-5
 * Register Patient - estimated_time-4 hours | actual_time-3
-* Edit Patient - estimated_time-4 hours | actual_time-3
+* Edit Patient -     estimated_time-4 hours | actual_time-3
 
 ## Contributors
 
