@@ -18,11 +18,11 @@
 
 [UserStories](https://drive.google.com/file/d/1C37uJgeLx78I-3O81adCuMBceWetPhsl/view?usp=sharing)
 
-## DataBase Design
+## Iteration 1 - DataBase Design
 
 [iteration1-jeffery-daniel.drawio.pdf](https://github.com/user-attachments/files/17438583/iteration1-jeffery-daniel.drawio.pdf)
 
-## Iteration 2
+## Iteration 2 - Program Init
 
 * Login/Logout -     estimated_time-6 hours | actual_time-5
 * Register Patient - estimated_time-4 hours | actual_time-3
