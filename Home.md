@@ -22,6 +22,11 @@
 
 [iteration1-jeffery-daniel.drawio.pdf](https://github.com/user-attachments/files/17438583/iteration1-jeffery-daniel.drawio.pdf)
 
+## Iteration 2
+
+Login/Logout
+
+
 ## Contributors
 
 * **Daniel Rivera**<br />Email: drivera3@my.westga.edu
