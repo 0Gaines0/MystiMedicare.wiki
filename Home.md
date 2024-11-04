@@ -24,9 +24,17 @@
 
 ## Iteration 2 - Program Init
 
-* Login/Logout -     estimated_time-6 hours | actual_time-5
-* Register Patient - estimated_time-4 hours | actual_time-3
-* Edit Patient -     estimated_time-4 hours | actual_time-3
+* Login/Logout     -  estimated_time-6 hours | actual_time-5
+* Register Patient -  estimated_time-4 hours | actual_time-3
+* Edit Patient     -  estimated_time-4 hours | actual_time-3
+
+## Iteration 3 - Patient Centric
+
+* Search Patient      -  estimated_time-3 hours | actual_time-2
+* Create Appointment  -  estimated_time-3 hours | actual_time-3
+* Routine Checkup     -  estimated_time-3 hours | actual_time-2
+* Display Appointment -  estimated_time-3 hours | actual_time-2
+* Edit Appointment    -  estimated_time-3 hours | actual_time-1
 
 ## Contributors
 
