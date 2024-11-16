@@ -36,6 +36,13 @@
 * Display Appointment -  estimated_time-3 hours | actual_time-2
 * Edit Appointment    -  estimated_time-3 hours | actual_time-1
 
+## Iteration 4 - Patient Test Centric
+
+* Diagnosis/Order Test -  estimated_time-3 hours | actual_time-3
+* Test Results         -  estimated_time-3 hours | actual_time-1
+* Final Diagnosis      -  estimated_time-3 hours | actual_time-2
+* Search Visit Info    -  estimated_time-3 hours | actual_time-1
+
 ## Contributors
 
 * **Daniel Rivera**<br />Email: drivera3@my.westga.edu
