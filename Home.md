@@ -43,6 +43,11 @@
 * Final Diagnosis      -  estimated_time-3 hours | actual_time-2
 * Search Visit Info    -  estimated_time-3 hours | actual_time-1
 
+## Iteration 5 - Admin Centric
+
+* Admin Query          -  estimated_time-3 hours | actual_time-1
+* Admin Reporting      -  estimated_time-3 hours | actual_time-1
+
 ## Contributors
 
 * **Daniel Rivera**<br />Email: drivera3@my.westga.edu
