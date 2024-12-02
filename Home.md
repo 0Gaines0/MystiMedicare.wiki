@@ -47,6 +47,7 @@
 
 * Admin Query          -  estimated_time-3 hours | actual_time-1
 * Admin Reporting      -  estimated_time-3 hours | actual_time-1
+* Hashing Information  -  estimated_time-3 hours | actual_time-1
 
 ## Contributors
 
